@@ -1,0 +1,8 @@
+git --version
+git config --global user.name "Ahmed Eslam Hosny"
+git config --global user.email "ahmedeslamhosny@gmail.com"
+git config --global --list
+git clone https://github.com/ahmedeslamhosny-svg/gdg-cic-data-science-track.git
+cd gdg-cic-data-science-track
+pwd
+ls
